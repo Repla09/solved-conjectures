@@ -59,7 +59,13 @@ Below the threshold, no counterexample appeared either: all graphs with $n = 7$,
 - **Core:** random sampling finds a bounded vertex set $B$ whose induced graph contains a balanced blow-up $F(t)$ of a dense graph $F$. Hamiltonian cycles of $F(t)$ correspond to Euler tours of type multigraphs. The Abrham–Kotzig theorem connects tours with the same multigraph, and an alternating-trail exchange moves any multigraph to a fixed target.
 - **Growth:** the remaining vertices are added one at a time in a random order. Each new vertex has more than half the current graph as neighbours, and a lifting lemma keeps $R$ connected.
 
+## Since then
+
+The exact conjecture, $\delta(G) \ge n/2$ for all $n$, has been proved. Both proofs cover every graph satisfying Ore's condition, so they include Theorems 1 and 2 above.
+
+- **Estereg** posted a [computer-assisted proof](https://github.com/Estereg/math-results/tree/main/kazazi-backbite-conjecture) on 27 November 2026, later formalized in Lean 4.
+- **Kazazi** posted a proof that needs no computer, with a diameter bound of $174n + 6$, on 4 December 2026 ([arXiv:2612.06842](https://arxiv.org/abs/2612.06842)).
+
 ## Still open
 
-- The exact conjecture $\delta(G) \ge n/2$ for all $n$, and even $\delta(G) \ge n/2 + C$ for a fixed constant $C$.
-- Whether a threshold below $n/2$ already works. Small cases hint that it might.
+- The exact minimum-degree threshold for large $n$. Kazazi's examples show that $\lfloor n/2 \rfloor - 3$ is not enough. [Çam's repository](https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic) reports a computer-assisted proof that $\lfloor n/2 \rfloor$ is enough.

@@ -2,9 +2,11 @@
 
 **Theorem.** For every fixed $\varepsilon>0$ there is an $n_0(\varepsilon)$ such that every simple graph $G$ on $n\ge n_0(\varepsilon)$ vertices with $\delta(G)\ge(1/2+\varepsilon)n$ has connected Hamiltonian-path reconfiguration graph $R(G)$.
 
-This proves the asymptotic version of Kazazi's Conjecture 7.8. Together with his disconnected examples at $\lfloor n/2\rfloor-3$, it determines the limiting minimum-degree ratio as $1/2$. The exact Dirac threshold remains open here. The proof first builds a bounded set of vertices on which connectivity can be proved by Euler tours. It then adds the remaining vertices one at a time. The finite checks in [README.md](README.md) are independent of the asymptotic proof. [Kazazi, *Connectivity of the reconfiguration graph of Hamiltonian paths*](https://arxiv.org/html/2610.05068v1)
+This proves the asymptotic version of Kazazi's Conjecture 7.8. Together with his disconnected examples at $\lfloor n/2\rfloor-3$, it determines the limiting minimum-degree ratio as $1/2$. The proof here does not reach the exact Dirac threshold, which has since been settled (see below). The proof first builds a bounded set of vertices on which connectivity can be proved by Euler tours. It then adds the remaining vertices one at a time. The finite checks in [README.md](README.md) are independent of the asymptotic proof. [Kazazi, *Connectivity of the reconfiguration graph of Hamiltonian paths*](https://arxiv.org/html/2610.05068v1)
 
 **Earlier work.** Efe Çam published a proof of the asymptotic theorem on 26 November 2026, about 24 hours before this one, by a similar route: a vertex-extension lemma, a blow-up handled with Euler trails, and a core found by random sampling. [Çam, *Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically n/2*](https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic)
+
+**Later work.** The exact conjecture, $\delta(G)\ge n/2$ for every $n$, was then proved by [Estereg](https://github.com/Estereg/math-results/tree/main/kazazi-backbite-conjecture) with computer assistance and by [Kazazi, *Backbite reconfiguration of Hamiltonian paths under Ore's condition*](https://arxiv.org/abs/2612.06842) without a computer.
 
 ## 1. Paths, cycles, and a spanning Dirac subgraph
 
@@ -92,4 +94,4 @@ for an absolute constant $K$. To see the dependence, take $r$ to be the least ev
 
 $$\log\log n \ \ge\ C\gamma^{-2}\log^2(1/\gamma)$$
 
-for a sufficiently large absolute $C$, since $\log(t^r)=3r\log r$. Now substitute $\gamma=(K/16)\log\log\log n/\sqrt{\log\log n}$ and increase $K$ if necessary. This gives the displayed degree bound. The argument still requires a growing additive surplus. Whether a fixed surplus, or zero surplus, suffices for every order is open here.
+for a sufficiently large absolute $C$, since $\log(t^r)=3r\log r$. Now substitute $\gamma=(K/16)\log\log\log n/\sqrt{\log\log n}$ and increase $K$ if necessary. This gives the displayed degree bound. The argument still requires a growing additive surplus. It does not show that a fixed surplus, or zero surplus, suffices for every order; the later work cited at the start does.
