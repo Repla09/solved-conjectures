@@ -18,6 +18,10 @@ With Kazazi's examples, this shows that $1/2$ is the right limiting minimum-degr
 
 **Lemma (descent).** If $H \subseteq G$ is a spanning subgraph with $\delta(H) \ge n/2$, every Hamiltonian path of $G$ can be backbitten into a Hamiltonian path of $H$. So the conjecture only needs checking on edge-minimal Dirac graphs, which is what makes the computer check fast.
 
+## Earlier work
+
+Efe Çam published a proof of the asymptotic statement (Theorem 1) before this one: [*Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically n/2*](https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic). It went public on 26 November 2026 at 04:23 UTC ([commit `6e5e894`](https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic/commit/6e5e894)), about 24 hours before the proof here. Both proofs build a dense core with Euler trails and random sampling, then add the remaining vertices one at a time with an extension lemma. That repository also contains a Lean 4 formalization of the theorem.
+
 ## What is checked, and how
 
 | Part | Method | Status |

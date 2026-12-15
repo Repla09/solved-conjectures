@@ -4,6 +4,8 @@
 
 This proves the asymptotic version of Kazazi's Conjecture 7.8. Together with his disconnected examples at $\lfloor n/2\rfloor-3$, it determines the limiting minimum-degree ratio as $1/2$. The exact Dirac threshold remains open here. The proof first builds a bounded set of vertices on which connectivity can be proved by Euler tours. It then adds the remaining vertices one at a time. The finite checks in [README.md](README.md) are independent of the asymptotic proof. [Kazazi, *Connectivity of the reconfiguration graph of Hamiltonian paths*](https://arxiv.org/html/2610.05068v1)
 
+**Earlier work.** Efe Çam published a proof of the asymptotic theorem on 26 November 2026, about 24 hours before this one, by a similar route: a vertex-extension lemma, a blow-up handled with Euler trails, and a core found by random sampling. [Çam, *Backbite reconfiguration of Hamiltonian paths: the minimum-degree threshold is asymptotically n/2*](https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic)
+
 ## 1. Paths, cycles, and a spanning Dirac subgraph
 
 All paths and cycles are unoriented. Say that a path *represents* a Hamiltonian cycle if it is obtained by cutting one edge of the cycle. All cuts of a given cycle belong to the same component of $R(G)$. Indeed, a backbite between the two endpoints restores the cut edge and cuts the next edge around the cycle. Thus it makes sense to speak of the component of a cycle. This is the cycle rotation used in Kazazi's paper. [Kazazi, Section 2](https://arxiv.org/html/2610.05068v1#S2)
