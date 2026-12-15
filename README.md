@@ -9,7 +9,7 @@ Proofs of open conjectures, each with a written proof and an executable check, a
 | # | Conjecture | Result | Lean |
 | :-: | :--- | :--- | :-: |
 | 1 | [Rofa's 0-rotatability conjecture for symmetric spiders](results/symmetric-spiders/) | Proved for every leg length $L \ge 5$. With the known cases $L \le 4$, every symmetric spider is 0-rotatable. | ✅ |
-| 2 | [Kazazi's backbite conjecture for Dirac graphs](results/backbite-dirac/) | Proved asymptotically: $\delta(G) \ge (1/2+\varepsilon)n$ makes the backbite graph of Hamiltonian paths connected for large $n$. Also proved at exactly $n/2$ for graphs containing a spanning $K_{\lfloor n/2\rfloor,\lceil n/2\rceil}$, and checked by computer for all graphs up to 11 vertices. | — |
+| 2 | [Kazazi's backbite conjecture for Dirac graphs](results/backbite-dirac/) | Proved asymptotically: $\delta(G) \ge (1/2+\varepsilon)n$ makes the backbite graph of Hamiltonian paths connected for large $n$. Also proved at exactly $n/2$ for graphs containing a spanning $K_{\lfloor n/2\rfloor,\lceil n/2\rceil}$, and checked by computer for all graphs up to 11 vertices. [Efe Çam](https://github.com/the-arma-of-owl/kazazi-backbite-asymptotic) published a proof of the asymptotic statement about a day earlier. | — |
 
 ✅ in the Lean column means the main theorem is fully checked by Lean, with no `sorry` and no axioms beyond Lean's standard three (`propext`, `Classical.choice`, `Quot.sound`). — means a written proof plus computer checks.
 
