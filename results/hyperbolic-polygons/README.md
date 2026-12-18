@@ -12,9 +12,11 @@ Oleg Khrulev proved this in December 2026 ([doi:10.5281/zenodo.25247804](https:/
 
 ## The result
 
-**Theorem.** Yes, for every odd $n \ge 5$. In fact, for every $n \ge 4$ there is a simple convex $n$-gon with all angles in $\{\pi/3, \pi/2, 2\pi/3\}$, with $n-2$ sides of length $1$ or $2$, and with two transcendental sides of length
+**Theorem.** Yes, for every odd $n \ge 5$. In fact, for every $n \ge 4$ there is a simple convex $n$-gon with all angles in $\lbrace \pi/3, \pi/2, 2\pi/3\rbrace$, with $n-2$ sides of length $1$ or $2$, and with two transcendental sides of length
 
-$$x = 2\,\mathrm{artanh}\left(\frac{2-\sqrt3}{\tanh(1/2)}\right) \approx 1.32441.$$
+```math
+x = 2\mathrm{artanh}\left(\frac{2-\sqrt3}{\tanh(1/2)}\right) \approx 1.32441.
+```
 
 Together with Khrulev's lower bound, the maximum number of algebraic sides is exactly $n-2$ for every $n \ge 4$.
 

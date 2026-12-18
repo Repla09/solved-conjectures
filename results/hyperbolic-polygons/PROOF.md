@@ -4,12 +4,12 @@
 $n\ge 4$ the maximum number of sides of algebraic length in a simple
 rational-angled $n$-gon without straight vertices is **$n-2$**.
 It is attained by a convex polygon with all interior angles in
-$\{\pi/3,\pi/2,2\pi/3\}$, all algebraic lengths in $\{1,2\}$, and two
+$\lbrace \pi/3,\pi/2,2\pi/3\rbrace$, all algebraic lengths in $\lbrace 1,2\rbrace$, and two
 nonadjacent sides of the same transcendental length
 
-$$
- x=2\operatorname{artanh}\!\left(\frac{2-\sqrt3}{\tanh(1/2)}\right).
-$$
+```math
+ x=2\mathrm{artanh}\left(\frac{2-\sqrt3}{\tanh(1/2)}\right).
+```
 
 For $n=3$ the maximum is zero. The maxima are unchanged if one allows
 self-intersections and uses rational signed turns, excluding straight
@@ -25,10 +25,10 @@ side lengths of hyperbolic polygons: a proof of Calcut's conjecture*
 
 There is a simple convex quadrilateral $ABCD$ with
 
-$$
+```math
  AB=CD=1,\quad BC=DA=x,\qquad
  \angle A=\angle C=\pi/2,\quad \angle B=\angle D=\pi/3.
-$$
+```
 
 **Proof.** First, $\tanh(1/2)=(e-1)/(e+1)>1/3>2-\sqrt3>0$, so $x$
 is finite and positive.
@@ -37,28 +37,28 @@ Make a right triangle $BAD$ with legs $AB=1$, $AD=x$ and hypotenuse
 $BD=d$. Denote the angles at $B,D$ by $u,v$. Write $C_t=\cosh t$,
 $S_t=\sinh t$. The hyperbolic cosine and sine laws give
 
-$$
+```math
  C_d=C_1C_x,\qquad
  \sin u=\frac{S_x}{S_d},\quad \cos u=\frac{S_1C_x}{S_d},
  \qquad
  \sin v=\frac{S_1}{S_d},\quad \cos v=\frac{S_xC_1}{S_d}.
-$$
+```
 
 Thus, using $S_d^2=(C_1C_x-1)(C_1C_x+1)$,
 
-$$
+```math
  \sin(u+v)=\frac{C_1+C_x}{C_1C_x+1},\qquad
  \cos(u+v)=\frac{S_1S_x}{C_1C_x+1}.
-$$
+```
 
 In particular $0<u+v<\pi/2$, and
 
-$$
+```math
  \tan\frac{\pi/2-u-v}{2}
  =\frac{\cos(u+v)}{1+\sin(u+v)}
  =\frac{S_1S_x}{(C_1+1)(C_x+1)}
  =\tanh(1/2)\tanh(x/2)=2-\sqrt3=\tan(\pi/12).
-$$
+```
 
 Hence $u+v=\pi/3$.
 
@@ -128,12 +128,12 @@ are
 | $D'$ | $\pi/3$ | $D'D$ | $2$ |
 | $D$ | $\pi/3$ | $DA$ | $x$ |
 
-Here $x=2\operatorname{artanh}((2-\sqrt3)/\tanh(1/2))\approx1.32441183744$.
+Here $x=2\mathrm{artanh}((2-\sqrt3)/\tanh(1/2))\approx1.32441183744$.
 
 ## Lemma 3. The arithmetic bound
 
 In a closed geodesic polygon with positive sides and signed turns
-$\theta\in(-\pi,\pi)\setminus\{0\}$ rational multiples of $\pi$, at
+$\theta\in(-\pi,\pi)\setminus\lbrace 0\rbrace$ rational multiples of $\pi$, at
 least two side lengths are transcendental. In a triangle all three are.
 
 **Proof** (the off-diagonal argument of Khrulev's Theorem B).
@@ -141,11 +141,11 @@ Use the Lindemann–Weierstrass theorem in the form that exponentials of
 distinct algebraic numbers are linearly independent over the algebraic
 numbers. In the upper half-plane the matrices
 
-$$
+```math
  A_l=\begin{pmatrix}e^{l/2}&0\\0&e^{-l/2}\end{pmatrix},\qquad
  K_\theta=\begin{pmatrix}\cos(\theta/2)&\sin(\theta/2)\\
  -\sin(\theta/2)&\cos(\theta/2)\end{pmatrix}
-$$
+```
 
 encode travel and turning. Indeed, represent a unit tangent by the
 Möbius isometry taking the upward tangent at $i$ to it. Right multiplication
@@ -156,10 +156,10 @@ gives the identity isometry, hence matrix $\pm I$.
 
 Suppose all sides except possibly $u$ are algebraic. Start with $u$, so
 
-$$
+```math
  A_u N=\pm I,\qquad
  N=K_{\theta_1} A_{l_1} K_{\theta_2}\cdots A_{l_{n-1}} K_{\theta_n}.
-$$
+```
 
 Then $N_{12}=0$. Expanding this entry gives a sum of exponentials of
 $\frac12\sum_j\pm l_j$ with algebraic coefficients, since the half-angle
@@ -167,9 +167,9 @@ trigonometric values come from roots of unity. The largest exponent
 $\frac12\sum_j l_j$ occurs only by choosing the first diagonal entry of
 every travel matrix, by positivity. Its coefficient is
 
-$$
+```math
  \left(\prod_{j=1}^{n-1}\cos(\theta_j/2)\right)\sin(\theta_n/2)\ne0.
-$$
+```
 
 Even after grouping coincident exponents this contradicts
 Lindemann–Weierstrass.
