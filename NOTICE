@@ -1,0 +1,13 @@
+Solved conjectures
+Copyright 2026 Alpar Garib
+
+This repository includes work by others under the Apache License, Version 2.0:
+
+SolvedConjectures/HyperbolicPolygons/Lindemann.lean
+SolvedConjectures/HyperbolicPolygons/LindemannAlgebra.lean
+  The Lindemann-Weierstrass theorem, by Yuyang Zhao, copyright 2022.
+  Originally from mathlib4, commit 6b0789bdeca4439e9192d3df66ab39fc02d7494d:
+  https://github.com/leanprover-community/mathlib4/tree/6b0789bdeca4439e9192d3df66ab39fc02d7494d/Mathlib/NumberTheory/Transcendental/Lindemann
+  Adapted to Lean 4.36 in https://github.com/twinheterodox/dirichlet-series
+  (commit 6e4cd5223a9ddb5922be1dc994e91e4f5251315c).
+  Changed here: only the module names in imports and comments.

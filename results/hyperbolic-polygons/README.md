@@ -28,11 +28,32 @@ The lower bound and the argument behind it are Khrulev's. New here are the odd c
 
 | Part | Method | Status |
 | :--- | :--- | :-: |
-| Theorem, all $n \ge 4$ | Written proof: [PROOF.md](PROOF.md) | ✅ |
+| Maximum is exactly $n-2$, all $n \ge 4$ | Lean 4: [`Main.lean`](../../SolvedConjectures/HyperbolicPolygons/Main.lean) | ✅ |
+| Full theorem, with the explicit angles and lengths | Written proof: [PROOF.md](PROOF.md) | ✅ |
 | Closure, sides, angles, convexity for $4 \le n \le 25$ | [`scripts/verify.py`](scripts/verify.py), 110 digits | ✅ |
 | Sides and angles measured from reflected tiles, $4 \le n \le 15$ | [`scripts/independent_check.py`](scripts/independent_check.py) | ✅ |
 
-The proof has not been formalized in Lean or refereed.
+The proof has not been refereed.
+
+## The Lean proof
+
+[`Statement.lean`](../../SolvedConjectures/HyperbolicPolygons/Statement.lean) holds the exact claims, and [`Defs.lean`](../../SolvedConjectures/HyperbolicPolygons/Defs.lean) the definitions they use. For every $n \ge 4$, Lean checks that:
+
+- every closed polygon with rational angles and no straight or folded-back vertices has at least two transcendental sides, even if it crosses itself ([`LowerBound.lean`](../../SolvedConjectures/HyperbolicPolygons/LowerBound.lean));
+- some strictly convex one has exactly $n-2$ algebraic sides ([`Construction.lean`](../../SolvedConjectures/HyperbolicPolygons/Construction.lean));
+- so the maximum is exactly $n-2$, with or without convexity.
+
+There is no `sorry`, and the only axioms are Lean's standard three. The formula for $x$ above is proved in PROOF.md, not in Lean. Lean checks the proof, not whether the definitions match the usual meaning, so `Defs.lean` is the file to read critically.
+
+The Lean construction gives explicit coordinates for the vertices instead of reflecting repeatedly. The lower bound uses Yuyang Zhao's formalization of the Lindemann–Weierstrass theorem (see [NOTICE](../../NOTICE)).
+
+```sh
+lake exe cache get
+lake build
+lake env lean Audit.lean
+```
+
+## The numerical checks
 
 ```sh
 pip install mpmath
