@@ -30,3 +30,12 @@ jobs:
           python3 -m venv "$RUNNER_TEMP/venv" && "$RUNNER_TEMP/venv/bin/pip" install mpmath
           "$RUNNER_TEMP/venv/bin/python" results/hyperbolic-polygons/scripts/verify.py
           "$RUNNER_TEMP/venv/bin/python" results/hyperbolic-polygons/scripts/independent_check.py
+      - name: Erdős 635 checks
+        run: |
+          cd results/erdos-635/scripts
+          c++ -O3 -std=c++17 construct.cpp -o "$RUNNER_TEMP/construct"
+          c++ -O3 -std=c++17 replay.cpp -o "$RUNNER_TEMP/replay"
+          set -o pipefail
+          "$RUNNER_TEMP/construct" 20000000 log | "$RUNNER_TEMP/replay" 20000000
+          python3 check_prime_powers.py
+          python3 check_weights.py 1234567890 20
